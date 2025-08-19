@@ -1,0 +1,109 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-image: radial-gradient(circle, #ee9292, #96eecc);
+  color: #333;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+}
+
+.calendar {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  height: 40%;
+}
+
+#right , #left {
+  width: 50%;
+  height: 100%;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 50%;
+  padding: 20px;
+  box-sizing: border-box;
+  flex-direction: column ;
+}
+#right {
+  background-image: linear-gradient(to bottom right, #f5b9eb, #99edf3);
+  border-right: 1px solid #ccc;
+  margin: 0 0 0 20px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+#left {
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  background-image: linear-gradient(to bottom right, #bdf399, #fcdbb0);
+  border-left: 1px solid #ccc;
+}
+
+#date {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px rgba(0, 0
+, 0, 0.1);
+  font-family: 'Courier New', Courier, monospace;
+  text-align: center;
+  padding: 0px 10px 10px 10px;
+}
+#day {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #555;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px rgba(0, 0
+, 0, 0.1);
+  font-family: 'Courier New', Courier, monospace;
+  text-align: center;
+  padding: 0px 10px 10px 10px;
+
+}
+#month {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #000000;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  font-family: 'Courier New', Courier, monospace;
+  text-align: center;
+  padding: 10px;
+}
+#year {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: #999;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px rgba(0, 0
+, 0.1);
+  font-family: 'Courier New', Courier, monospace;
+  text-align: center;
+  padding: 10px;
+}
+
+
